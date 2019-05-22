@@ -33,7 +33,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 - `user_id` references `users`
-- index on `user_id`
+-  index on `user_id`
   
 ## `Reservations`
 | column name       | data type | details                        |
@@ -50,3 +50,17 @@
 - `restaurant_id` references `restaurants`
 - index on `[:restaurant_id, :user_id], unique: true`
 
+## `Ratings and Reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `restaurant_id`   | integer   | not null, indexed, foreign key |
+| `rating`          | integer   | not null                       |               
+| `body`            | string    | not null                       |  
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+- 'user_id' references 'users'
+- 'restaurant_id' references 'restaurants'
+- index on '[:restaurant_id, :user_id], unique: true'
