@@ -1,4 +1,4 @@
-mesaSilla, an openTable clone, is a social media application that allows users to make reservations at restaurants and create/write/read/rate restaurants with the ability of viewing other users' reviews.
+openMesa, an openTable clone, is a social media application that allows users to make reservations at restaurants and create/write/read/rate restaurants with the ability of viewing other users' reviews.
 
 ### 1. New account creation, login, and guest/demo login
   - Users can sign up, sign in, log out
