@@ -1,8 +1,8 @@
-Welcome to the mesaSilla wiki!
+Welcome to the openMesa wiki!
 
-# mesaSilla Design Documents
+# openMesa Design Documents
 
-[mesaSilla Live]()
+[openMesa Live]()
 
 1. [MVP list](mvp-list)
 2. [Schema](schema)
