@@ -1,0 +1,52 @@
+# Database Schema
+
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `fname`           | string    | not null                  |
+| `lname`           | string    | not null                  |           
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+  
+## `Restaurants`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
+| `aboutme`            | string    | not null                       |
+| `address`            | string    | not null,                      |
+| `city`               | string    | not null,                       |
+| `zipcode`            | string    | not null                       |
+| `phone`              | string    | not null,                      |
+| `capacity`           | integer   | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
+- `user_id` references `users`
+- index on `user_id`
+  
+## `Reservations`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `restaurant_id`   | integer   | not null, indexed, foreign key |
+| `party_amount`    | integer   | not null                       |               
+| `reservation_time`| datetime  | not null, indexed              |  
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+- `user_id` references `users`  
+- `restaurant_id` references `restaurants`
+- index on `[:restaurant_id, :user_id], unique: true`
+
