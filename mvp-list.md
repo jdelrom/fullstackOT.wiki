@@ -32,4 +32,4 @@ mesaSilla, an openTable clone, is a social media application that allows users t
   - Logged in users can 'favorite' their specified restaurant
   - Logged in users can see others users' 'favorite' restaurants
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README
