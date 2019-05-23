@@ -1,3 +1,4 @@
+```javascript
 { 
   entities: {
     restaurants: {
@@ -63,3 +64,4 @@
     lname: "poomba"
   }
 }
+```
