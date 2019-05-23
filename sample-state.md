@@ -1,12 +1,12 @@
-{
+{ 
   entities: {
     restaurants: {
       1: {
         id: 1,
         name: 'pizzaPlace',
         reviews_id: [40, 44, 4],
-      },
-    },
+      }
+    }
     reservations: {
       2: {
         user_id: 23,
@@ -15,6 +15,14 @@
         book_time: "7:00PM",
         book_date: "05/30/2019",
       },
+      
+      3: {
+          user_id: 12,
+          restaurant_id: 1,
+          party_size: 3,
+          book_time: "6:30PM",
+          boom_date: "05/29/2019",
+      }, 
       
       3: {
           user_id: 12,
