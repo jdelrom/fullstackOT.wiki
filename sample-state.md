@@ -6,7 +6,7 @@
         name: 'pizzaPlace',
         reviews_id: [40, 44, 4],
       }
-    }
+    },
     reservations: {
       2: {
         user_id: 23,
