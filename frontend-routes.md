@@ -1,10 +1,8 @@
 * Root
     * App
         * NavBar
-            * /user_dropdown
-                * UserDropDownMenu
-            * /user_calendar
-                * UserCalendar
+            * UserDropDownMenu
+            * UserCalendar
         * Main Component
         * Footer
 * /login
@@ -18,7 +16,7 @@
 * /featured_areas
     * FeaturedAreasMenu
 * /international_featured_areas
-    * InternationalFeaturedAreasMenu
+    * FeaturedInternationalAreasMenu
 restaurant page:
 * /restaurant/:restaurantId
     * Restaurant
@@ -27,15 +25,13 @@ restaurant page:
     * ReviewsIndex
         * ReviewsIndexItem
     * MakeReservationForm
-restaurant search results:
 * /restaurants
     * RestaurantIndexItem
         * RestaurantPhotos
     * SearchSideFilterBar
     * SearchBar
     * SortByDropDown
-user profile area:
-* /user_profile
+* /user_page
     * UpcomingReservations
     * /account_details
         * userInfo
