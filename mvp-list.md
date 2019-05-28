@@ -18,18 +18,17 @@ openMesa, an openTable clone, is a social media application that allows users to
 ### 4. Reservations 2days
   - Logged in users can create reservations
   - Logged in users will have a record of all previously made reservations
-  - Logged in users can cancel their own created reservation
+  - Logged in users can cancel their own created pending reservation
 
 ### 5. Ratings/Reviews 2days
   - Logged in users can rate restaurants based off a scale of 1-5 (in stars)
-  - Logged in users can create/edit/delete a review of a restaunt
+  - Logged in users can create/edit/delete a review of a restaurant
   - Logged in users will have a record of their reviews
   - Logged in users can see full reviews of other users on restaurant site
   - Users can view "snippets" of user reviews on restaurant site
 
 ### 6. Favorites 1day
-  - Users can view 'favorites' of a specific location
-  - Logged in users can 'favorite' their specified restaurant
-  - Logged in users can see others users' 'favorite' restaurants
+  - Logged in users can favorite their specified restaurant
+  - Logged in users can see others users favorite restaurants
 
 ### 7. Production README
