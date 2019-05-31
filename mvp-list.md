@@ -8,7 +8,6 @@ openMesa, an openTable clone, is a social media application that allows users to
 ### 2. Hosting on Heroku 1day
 
 ### 3. Create and Research/Search Restaurants 2days
-  - Logged in users can create a restaurant of their own.
   - Users can view a list restaurants
   - Logged in users can view the rating on existing restaurants
   - Users can see the amount of users that have written reviews of the restaurant
