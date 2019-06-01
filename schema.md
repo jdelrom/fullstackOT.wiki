@@ -24,16 +24,16 @@
 | `name`               | string    | not null                       |
 | `aboutme`            | string    | not null                       |
 | `address`            | string    | not null,                      |
-| `city`               | string    | not null,                       |
+| `city`               | string    | not null, indexed              |
 | `zipcode`            | string    | not null                       |
 | `phone`              | string    | not null,                      |
 | `capacity`           | integer   | not null                       |
-| `user_id`            | integer   | not null, indexed, foreign key |
+| `tag`                | string    | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-- `user_id` references `users`
--  index on `user_id`
+- index on 'tag'
+- index on 'name'
   
 ## `Reservations`
 | column name       | data type | details                        |
