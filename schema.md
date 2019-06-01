@@ -22,7 +22,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
-| `aboutme`            | string    | not null                       |
+| `aboutme`            | text      | not null                       |
 | `address`            | string    | not null,                      |
 | `city`               | string    | not null, indexed              |
 | `zipcode`            | string    | not null                       |
