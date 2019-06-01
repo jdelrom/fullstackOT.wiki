@@ -25,6 +25,7 @@
 | `aboutme`            | text      | not null                       |
 | `address`            | string    | not null,                      |
 | `city`               | string    | not null, indexed              |
+| `state`              | string    | not null                       |
 | `zipcode`            | string    | not null                       |
 | `phone`              | string    | not null,                      |
 | `capacity`           | integer   | not null                       |
