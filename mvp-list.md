@@ -9,7 +9,7 @@ openMesa, an openTable clone, is a social media application that allows users to
 
 ### 3. Research/Search Restaurants 2days
   - Users can view a list restaurants
-  - Logged in users can view the rating on existing restaurants
+  - Users can view the rating on restaurants
   - Users can see the amount of users that have written reviews of the restaurant
   - Users can search for restaurants based on names/tags
 
