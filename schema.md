@@ -43,7 +43,8 @@
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `restaurant_id`   | integer   | not null, indexed, foreign key |
 | `party_amount`    | integer   | not null                       |               
-| `reservation_time`| datetime  | not null, indexed              |  
+| `reservation_time`| datetime  | not null, indexed              |
+| `reservation_date`| datetime  | not null,                      |  
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
