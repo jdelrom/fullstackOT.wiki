@@ -10,7 +10,7 @@ openMesa was designed with production startup speed in mind.   Ruby on Rails and
 React/Redux was chosen for frontend development for it's versatility and adaptability.  It's ability to communicate effectively with the backend database allowed for easy manipulation of data.
 
 ## Project Design:
-openMesa was designed with OpenTable's restaurant in mind.  The idea was to replicate an almost identical web application.  Given the timeframe, more will be added to create a more pixel perfect design, but in the short amount of time, the simplicity of OpenTable's interface was applied.  Along with aesthetics, it's user friendly functionality was also implemented with the features created in the time frame.  
+openMesa was designed with OpenTable's site in mind.  The idea was to replicate an almost identical web application.  Given the timeframe, more will be added to create a more pixel perfect design, but in the short amount of time, the simplicity of OpenTable's interface was applied.  Along with aesthetics, it's user friendly functionality was also implemented with the features created in the time frame.  
 
 
 ## Features:
